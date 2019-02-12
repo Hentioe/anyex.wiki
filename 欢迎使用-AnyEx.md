@@ -1,1 +1,1 @@
-Welcome to the anyex wiki!
+Welcome to the AnyEx wiki!
