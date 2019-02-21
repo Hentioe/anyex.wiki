@@ -5,7 +5,7 @@
 ### 索引
 
 * [静态文档](https://anyex.bluerain.io/doc.html)
-* [在线测试](https://anyex.bluerain.io/swagger)
+* [在线调试](https://anyex.bluerain.io/swagger)
 
 ### 帮助
 
