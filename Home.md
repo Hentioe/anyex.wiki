@@ -4,8 +4,8 @@
 
 ### 索引
 
-* [在线文档(动态)](https://anyex.bluerain.io/swagger-ui/index.html)
-* [在线文档(静态)](https://anyex.bluerain.io/doc/index.html)
+* [在线文档](https://anyex.bluerain.io/swagger-ui/index.html)(动态)
+* [在线文档](https://anyex.bluerain.io/doc/index.html)(静态)
 
 ### 帮助
 
