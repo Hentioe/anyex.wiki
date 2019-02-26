@@ -16,6 +16,6 @@
 | 平台 | 账号 |
 |:---:|:---:|
 | QQ | 1249146043 |
-| TG | [t.me/Hentioe](t.me/Hentioe) |
+| TG | [t.me/Hentioe](https://t.me/Hentioe) |
 | 知乎 | [绅士喵](https://www.zhihu.com/people/Hentioe) |
 | 邮箱 | me@bluerain.io |
